@@ -1,0 +1,22 @@
+# Data files
+*.parquet
+*.zip
+
+# AI models
+*.gguf
+*.part
+
+# Power BI
+*.pbix
+
+# Environment
+.env*
+.platform
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# MLflow
+mlruns/
