@@ -1,0 +1,23 @@
+// Criar individualmente no modelo / Create separately in the model
+
+// #,0
+Fixed Complaints =
+SUM(telecom_monthly[fixed_complaints])
+
+// #,0
+Mobile Complaints =
+SUM(telecom_monthly[mobile_complaints])
+
+// 0.0000
+Fixed Complaint Rate =
+DIVIDE(
+    [Fixed Complaints] * 1000,
+    SUM(telecom_monthly[fixed_accesses])
+)
+
+// 0.0000
+Mobile Complaint Rate =
+DIVIDE(
+    [Mobile Complaints] * 1000,
+    SUM(telecom_monthly[mobile_accesses])
+)
